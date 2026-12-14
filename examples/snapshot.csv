@@ -1,0 +1,7 @@
+series,target_date,observed,value,unit,retrieved_at_utc,source_url,quality,cutoff_status,snapshot_id,report_date,phase,cutoff_at
+DEMO_A,2000-01-04,2000-01-04,12.34,demo units,2000-01-04T09:25:00+00:00,https://example.invalid/synthetic,official_exact_date,retrieved_before_cutoff,synthetic-2000-01-04-final,2000-01-04,final,2000-01-04T17:30:00+08:00
+DEMO_B,2000-01-04,2000-01-04,12.34,demo units,2000-01-04T09:25:00+00:00,https://example.invalid/synthetic,official_exact_date,retrieved_before_cutoff,synthetic-2000-01-04-final,2000-01-04,final,2000-01-04T17:30:00+08:00
+DEMO_C,2000-01-04,2000-01-04,12.34,demo units,2000-01-04T09:25:00+00:00,https://example.invalid/synthetic,official_exact_date,retrieved_before_cutoff,synthetic-2000-01-04-final,2000-01-04,final,2000-01-04T17:30:00+08:00
+DEMO_D,2000-01-04,2000-01-04,12.34,demo units,2000-01-04T09:25:00+00:00,https://example.invalid/synthetic,official_exact_date,retrieved_before_cutoff,synthetic-2000-01-04-final,2000-01-04,final,2000-01-04T17:30:00+08:00
+DEMO_STALE,2000-01-04,2000-01-03,12.34,demo units,2000-01-04T09:25:00+00:00,https://example.invalid/synthetic,official_exact_date,retrieved_before_cutoff,synthetic-2000-01-04-final,2000-01-04,final,2000-01-04T17:30:00+08:00
+DEMO_LATE,2000-01-04,2000-01-04,12.34,demo units,2000-01-04T09:31:00+00:00,https://example.invalid/synthetic,official_exact_date,retrieved_before_cutoff,synthetic-2000-01-04-final,2000-01-04,final,2000-01-04T17:30:00+08:00

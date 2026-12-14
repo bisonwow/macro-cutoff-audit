@@ -1,0 +1,75 @@
+{
+  "schema": "macro_snapshot/1",
+  "records": [
+    {
+      "series": "DEMO_A",
+      "target_date": "2000-01-04",
+      "observed": "2000-01-04",
+      "value": "12.34",
+      "unit": "demo units",
+      "retrieved_at_utc": "2000-01-04T09:25:00+00:00",
+      "source_url": "https://example.invalid/synthetic",
+      "quality": "official_exact_date",
+      "cutoff_status": "retrieved_before_cutoff"
+    },
+    {
+      "series": "DEMO_B",
+      "target_date": "2000-01-04",
+      "observed": "2000-01-04",
+      "value": "12.34",
+      "unit": "demo units",
+      "retrieved_at_utc": "2000-01-04T09:25:00+00:00",
+      "source_url": "https://example.invalid/synthetic",
+      "quality": "official_exact_date",
+      "cutoff_status": "retrieved_before_cutoff"
+    },
+    {
+      "series": "DEMO_C",
+      "target_date": "2000-01-04",
+      "observed": "2000-01-04",
+      "value": "12.34",
+      "unit": "demo units",
+      "retrieved_at_utc": "2000-01-04T09:25:00+00:00",
+      "source_url": "https://example.invalid/synthetic",
+      "quality": "official_exact_date",
+      "cutoff_status": "retrieved_before_cutoff"
+    },
+    {
+      "series": "DEMO_D",
+      "target_date": "2000-01-04",
+      "observed": "2000-01-04",
+      "value": "12.34",
+      "unit": "demo units",
+      "retrieved_at_utc": "2000-01-04T09:25:00+00:00",
+      "source_url": "https://example.invalid/synthetic",
+      "quality": "official_exact_date",
+      "cutoff_status": "retrieved_before_cutoff"
+    },
+    {
+      "series": "DEMO_STALE",
+      "target_date": "2000-01-04",
+      "observed": "2000-01-03",
+      "value": "12.34",
+      "unit": "demo units",
+      "retrieved_at_utc": "2000-01-04T09:25:00+00:00",
+      "source_url": "https://example.invalid/synthetic",
+      "quality": "official_exact_date",
+      "cutoff_status": "retrieved_before_cutoff"
+    },
+    {
+      "series": "DEMO_LATE",
+      "target_date": "2000-01-04",
+      "observed": "2000-01-04",
+      "value": "12.34",
+      "unit": "demo units",
+      "retrieved_at_utc": "2000-01-04T09:31:00+00:00",
+      "source_url": "https://example.invalid/synthetic",
+      "quality": "official_exact_date",
+      "cutoff_status": "retrieved_before_cutoff"
+    }
+  ],
+  "snapshot_id": "synthetic-2000-01-04-final",
+  "report_date": "2000-01-04",
+  "phase": "final",
+  "cutoff_at": "2000-01-04T17:30:00+08:00"
+}

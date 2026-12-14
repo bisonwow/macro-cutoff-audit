@@ -1,0 +1,9 @@
+{
+  "snapshot_id": "synthetic-2000-01-04-final",
+  "series": [
+    "DEMO_A",
+    "DEMO_B",
+    "DEMO_C"
+  ],
+  "reported_adopted_count": 1
+}
